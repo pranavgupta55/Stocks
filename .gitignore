@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.lib/
+lib/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+include/
+bin/
